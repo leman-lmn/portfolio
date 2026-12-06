@@ -156,43 +156,75 @@ nav a {
 
 .brand-logos {
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   flex-wrap: wrap;
-  gap: 45px;
+  gap: 24px;
 }
 
-.brand-logos img {
-  height: 100px;
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+}
+
+.brand img {
   width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
-  padding: 8px 16px;
 }
 
-/* Footer Hitam */
-footer {
-  height: 35px;
-  background: #111;
-  width: 100%;
+/* Ukuran khusus tiap brand */
+.brand-astro img {
+  width: 95px;
 }
 
-/* HP */
-@media (max-width: 700px) {
-  .hero {
-    flex-direction: column;
-    text-align: center;
-  }
+.brand-shirato img {
+  width: 110px;
+}
 
-  .photo {
-    width: 280px;
-    height: 360px;
-  }
+.brand-dailyco img {
+  width: 100px;
+}
 
+.brand-timezone img {
+  width: 115px;
+}
+
+.brand-gojek img {
+  width: 80px;
+}
+
+@media (max-width: 600px) {
   .brand-logos {
-    gap: 28px;
+    gap: 18px;
   }
 
-  .brand-logos img {
-    height: 38px;
+  .brand {
+    height: 45px;
   }
+
+  .brand-astro img {
+    width: 75px;
+  }
+
+  .brand-shirato img {
+    width: 85px;
+  }
+
+  .brand-dailyco img {
+    width: 78px;
+  }
+
+  .brand-timezone img {
+    width: 90px;
+  }
+
+  .brand-gojek img {
+    width: 65px;
+  }
+}
 }
