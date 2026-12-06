@@ -1,139 +1,198 @@
 /* Leman Portfolio - Simple & Clean */
-* { margin:0; 
-    padding:0; 
-    box-sizing:border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body { 
-    font-family: Arial, sans-serif; 
-    background:#111; 
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
 }
 
 header {
-  background:#FFCC00;
-  display:flex; 
-  justify-content:space-between; 
-  align-items:center;
-  padding:15px 6%;
+  background: #FFCC00;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
 }
 
 .logo {
-  background:#000;  
-  color:#FFCC00; 
-  width:35px; 
-  height:35px;
-  border-radius:50%; 
-  display:grid; 
-  place-items:center; 
-  font-weight:bold;
+  background: #000;
+  color: #FFCC00;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
 }
 
-nav a { 
-  margin-left:15px; 
-  text-decoration:none; 
-  color:#000; 
-  font-size:14px; 
-  font-weight:bold;
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  font-weight: bold;
 }
 
 /* Hero Kuning */
 .hero {
-  background:#FFCC00;
-  display:flex; 
-  align-items:center; 
-  justify-content:space-between;
-  padding:40px 6%; gap:30px;
+  background: #FFCC00;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 6%;
+  gap: 30px;
 }
 
-.text h1 { font-size:45px; 
-  line-height:1; 
+.text h1 {
+  font-size: 45px;
+  line-height: 1;
 }
 
-.text b { 
-  display:block; 
-  margin:10px 0 5px; 
-  font-size:13px; 
+.text b {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 13px;
 }
 
-.text p { 
-  font-size:13px; 
-  opacity:0.7; 
-  margin-bottom:15px; 
+.text p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 15px;
 }
 
-.btns a { 
-  text-decoration:none; 
-  padding:8px 16px; 
-  border-radius:20px; 
-  font-size:12px; 
-  margin-right:8px; 
+.btns a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 8px;
 }
 
-.btn-fill { 
-  background:#000; 
-  color:#fff; 
+.btn-fill {
+  background: #000;
+  color: #fff;
 }
-.btn-line { 
-  border:1.5px 
-  solid #000; 
-  color:#000; }
+
+.btn-line {
+  border: 1.5px solid #000;
+  color: #000;
+}
 
 .photo {
-  width:320px;
-  height:420px;
-  border:4px solid #000;
-  border-radius:20px;
-  overflow:hidden;
-  background:#fff;
-  box-shadow: 12px 12px 0px #000, 0px 20px 40px rgba(0,0,0,0.3);
+  width: 320px;
+  height: 420px;
+  border: 4px solid #000;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 12px 12px 0px #000, 0px 20px 40px rgba(0, 0, 0, 0.3);
 }
 
-.photo img { 
-  width:100%; 
-  height:100%; 
-  object-fit:cover; 
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* About Biru */
 .about {
-  background:#2D5BFF; 
-  color:#fff;
-  padding:40px 6%; 
-  text-align:center;
+  background: #2D5BFF;
+  color: #fff;
+  padding: 50px 6% 60px;
+  text-align: center;
 }
 
-.about h2 { 
-  margin-bottom:10px; 
+.about h2 {
+  margin-bottom: 10px;
 }
 
-.about p { 
-  font-size:12px; 
-  max-width:450px; 
-  margin:0 auto 20px; 
-  opacity:0.9; 
+.about p {
+  font-size: 12px;
+  max-width: 450px;
+  margin: 0 auto 24px;
+  opacity: 0.9;
+  line-height: 1.5;
 }
 
-.box-wrap { 
-  display:flex; 
-  gap:15px; 
-  justify-content:center; 
-  flex-wrap:wrap; 
+.box-wrap {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
-.box { 
-  background:#fff; 
-  color:#000; 
-  padding:12px 18px; 
-  border-radius:10px; 
-  font-size:12px; 
+.box {
+  background: #fff;
+  color: #000;
+  padding: 16px 24px;
+  border: 2px solid #000;
+  border-radius: 14px;
+  font-size: 12px;
+  box-shadow: 0px 5px 0px #000;
 }
 
-.box b { 
-  display:block; 
+.box b {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+/* Logo Brand Pengalaman */
+.brands {
+  margin-top: 45px;
+  text-align: center;
+}
+
+.brands span {
+  display: block;
+  font-size: 12px;
+  opacity: 0.75;
+  margin-bottom: 24px;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+
+.brand-logos img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* Footer Hitam */
+footer {
+  height: 35px;
+  background: #111;
+  width: 100%;
 }
 
 /* HP */
-@media(max-width:700px){
-  .hero { flex-direction:column; text-align:center; }
-  .photo { width:280px; height:360px; }
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .photo {
+    width: 280px;
+    height: 360px;
+  }
+
+  .brand-logos {
+    gap: 28px;
+  }
+
+  .brand-logos img {
+    height: 38px;
+  }
 }
