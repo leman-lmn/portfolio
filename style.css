@@ -1,29 +1,21 @@
 /* =========================================================
    LEMan PORTFOLIO — STYLE CSS
-   Mengatur tampilan header, hero, tentang, logo brand,
-   footer, dan tampilan mobile.
+   Mengatur header, hero, about, logo brand, footer, dan tampilan mobile.
    ========================================================= */
 
-/* =========================================================
-   1. PENGATURAN DASAR
-   Menghapus margin dan padding bawaan browser.
-   ========================================================= */
+/* Pengaturan dasar */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Mengatur font dan warna latar utama halaman. */
 body {
   font-family: Arial, sans-serif;
   background: #111;
 }
 
-/* =========================================================
-   2. HEADER
-   Membuat header kuning dengan logo dan navigasi.
-   ========================================================= */
+/* Header dan logo */
 header {
   background: #FFCC00;
   display: flex;
@@ -32,10 +24,6 @@ header {
   padding: 15px 6%;
 }
 
-/* =========================================================
-   3. LOGO BULAT
-   Membuat logo berbentuk lingkaran berisi huruf L.
-   ========================================================= */
 .logo {
   width: 35px;
   height: 35px;
@@ -47,10 +35,6 @@ header {
   font-weight: bold;
 }
 
-/* =========================================================
-   4. NAVIGASI
-   Mengatur tampilan tautan menu di header.
-   ========================================================= */
 nav a {
   margin-left: 15px;
   color: #000;
@@ -59,10 +43,7 @@ nav a {
   text-decoration: none;
 }
 
-/* =========================================================
-   5. SECTION HERO
-   Membuat area utama kuning berisi teks dan foto.
-   ========================================================= */
+/* Hero */
 .hero {
   background: #FFCC00;
   display: flex;
@@ -72,10 +53,6 @@ nav a {
   padding: 40px 6%;
 }
 
-/* =========================================================
-   6. TEKS HERO
-   Mengatur judul, jabatan, dan deskripsi profil.
-   ========================================================= */
 .text h1 {
   font-size: 45px;
   line-height: 1;
@@ -95,10 +72,6 @@ nav a {
   line-height: 1.5;
 }
 
-/* =========================================================
-   7. TOMBOL HERO
-   Mengatur posisi, padding, dan bentuk tombol.
-   ========================================================= */
 .btns a {
   display: inline-block;
   margin-right: 8px;
@@ -109,28 +82,16 @@ nav a {
   text-decoration: none;
 }
 
-/* =========================================================
-   8. TOMBOL ISI HITAM
-   Mengubah tombol Chat menjadi tombol hitam.
-   ========================================================= */
 .btn-fill {
   background: #000;
   color: #fff;
 }
 
-/* =========================================================
-   9. TOMBOL OUTLINE
-   Membuat tombol Download CV berbingkai hitam.
-   ========================================================= */
 .btn-line {
   border: 1.5px solid #000;
   color: #000;
 }
 
-/* =========================================================
-   10. FOTO PROFIL
-   Membuat bingkai foto hitam dengan bayangan.
-   ========================================================= */
 .photo {
   width: 320px;
   height: 420px;
@@ -144,17 +105,13 @@ nav a {
     0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
-/* Memastikan foto mengisi bingkai tanpa distorsi. */
 .photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-/* =========================================================
-   11. SECTION ABOUT
-   Membuat bagian biru berisi deskripsi profil.
-   ========================================================= */
+/* About dan statistik */
 .about {
   background: #2D5BFF;
   color: #fff;
@@ -162,12 +119,10 @@ nav a {
   text-align: center;
 }
 
-/* Memberi jarak bawah pada judul About. */
 .about h2 {
   margin-bottom: 10px;
 }
 
-/* Mengatur isi deskripsi pada bagian About. */
 .about p {
   max-width: 450px;
   margin: 0 auto 24px;
@@ -176,10 +131,6 @@ nav a {
   line-height: 1.5;
 }
 
-/* =========================================================
-   12. PEMBUNGKUS KARTU STATISTIK
-   Menata kartu pengalaman secara fleksibel.
-   ========================================================= */
 .box-wrap {
   display: flex;
   justify-content: center;
@@ -187,10 +138,6 @@ nav a {
   gap: 15px;
 }
 
-/* =========================================================
-   13. KARTU STATISTIK
-   Membuat kartu putih berisi angka pengalaman.
-   ========================================================= */
 .box {
   padding: 16px 24px;
   background: #fff;
@@ -203,23 +150,18 @@ nav a {
     0 10px 20px rgba(0, 0, 0, 0.25);
 }
 
-/* Memperbesar angka atau teks utama pada kartu. */
 .box b {
   display: block;
   margin-bottom: 2px;
   font-size: 14px;
 }
 
-/* =========================================================
-   14. SECTION BRAND
-   Membuat bagian berisi logo pengalaman kerja.
-   ========================================================= */
+/* Brand dan logo */
 .brands {
   margin-top: 45px;
   text-align: center;
 }
 
-/* Mengatur teks judul daftar brand. */
 .brands span {
   display: block;
   margin-bottom: 24px;
@@ -227,10 +169,6 @@ nav a {
   font-size: 12px;
 }
 
-/* =========================================================
-   15. PEMBUNGKUS LOGO BRAND
-   Menyusun semua logo secara terpusat dan responsif.
-   ========================================================= */
 .brand-logos {
   display: flex;
   align-items: center;
@@ -239,10 +177,6 @@ nav a {
   gap: 24px;
 }
 
-/* =========================================================
-   16. KOTAK LOGO BRAND
-   Menjaga tinggi area setiap logo agar sejajar.
-   ========================================================= */
 .brand {
   height: 60px;
   display: flex;
@@ -250,10 +184,6 @@ nav a {
   justify-content: center;
 }
 
-/* =========================================================
-   17. GAMBAR LOGO BRAND
-   Menjaga gambar tetap utuh dan proporsional.
-   ========================================================= */
 .brand img {
   width: auto;
   height: auto;
@@ -263,10 +193,6 @@ nav a {
   border-radius: 8px;
 }
 
-/* =========================================================
-   18. UKURAN KHUSUS LOGO DESKTOP
-   Mengatur lebar masing-masing logo pada layar desktop.
-   ========================================================= */
 .brand-astro img {
   width: 120px;
 }
@@ -290,53 +216,39 @@ nav a {
 .brand-iss img {
   width: 360px;
   max-width: 95vw;
-  height: auto;
   transform: scale(1.25);
-  transform-origin: center;
 }
 
 .brand-aos img {
   width: 340px;
 }
 
-/* =========================================================
-   19. FOOTER
-   Membuat bagian hitam paling bawah halaman.
-   ========================================================= */
+/* Footer */
 footer {
-  width: 100%;
   height: 35px;
   background: #111;
 }
 
-/* =========================================================
-   20. TAMPILAN MOBILE
-   Menyesuaikan layout untuk layar maksimal 768px.
-   ========================================================= */
+/* Tampilan mobile */
 @media (max-width: 768px) {
-  /* Menambah jarak pada navigasi header. */
   header {
     gap: 12px;
   }
 
-  /* Menempatkan teks dan foto secara vertikal. */
   .hero {
     flex-direction: column;
     padding: 30px 6% 45px;
     text-align: center;
   }
 
-  /* Mengurangi ukuran judul pada layar kecil. */
   .text h1 {
     font-size: 38px;
   }
 
-  /* Mengurangi jarak antar tombol. */
   .btns a {
     margin: 4px;
   }
 
-  /* Menyesuaikan ukuran foto dengan layar ponsel. */
   .photo {
     width: min(260px, 80vw);
     height: auto;
@@ -344,20 +256,14 @@ footer {
     margin-top: 10px;
   }
 
-  /* Memperkecil jarak antar logo pada mobile. */
   .brand-logos {
     gap: 18px;
   }
 
-  /* Mengurangi tinggi area logo pada mobile. */
   .brand {
     height: 45px;
   }
 
-  /* =========================================================
-     21. UKURAN KHUSUS LOGO MOBILE
-     Mengatur ukuran logo agar sesuai layar ponsel.
-     ========================================================= */
   .brand-astro img {
     width: 75px;
   }
@@ -370,20 +276,11 @@ footer {
     width: 78px;
   }
 
-  .brand-timezone img {
-    width: 130px;
-  }
-
-  .brand-gojek img {
-    width: 80px;
-  }
-
   .brand-iss img {
     width: 110px;
   }
 
   .brand-aos img {
-    width: 340px;
-     max-width: 90vw;
+    max-width: 90vw;
   }
-   }
+}
