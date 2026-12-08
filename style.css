@@ -288,7 +288,11 @@ nav a {
 }
 
 .brand-iss img {
-  width: 95px;
+  width: 320px;
+  max-width: 95vw;
+  height: auto;
+  transform: scale(1.25);
+  transform-origin: center;
 }
 
 .brand-aos img {
