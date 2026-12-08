@@ -213,9 +213,14 @@ nav a {
   width: 80px;
 }
 
+/* ISS diperbesar agar jelas terlihat dibanding ukuran sebelumnya. */
+.brand-iss {
+  width: 220px;
+}
+
 .brand-iss img {
-  width: 110px;
-  max-width: 95vw;
+  width: 100%;
+  max-width: none;
   transform: none;
 }
 
@@ -276,8 +281,8 @@ footer {
     width: 78px;
   }
 
-  .brand-iss img {
-    width: 110px;
+  .brand-iss {
+    width: min(180px, 45vw);
   }
 
   .brand-aos img {
