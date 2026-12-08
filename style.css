@@ -189,9 +189,9 @@ nav a {
 .brand-shirato img { width: 150px; }
 .brand-dailyco img { width: 100px; }
 .brand-timezone img { width: 115px; }
-.brand-gojek img { width: 80px; }
+.brand-gojek img { width: 100px; }
 .brand-iss img { width: 115px; }
-.brand-aos img { width: 80px;}
+.brand-aos img { width: 100px;}
 
 /* Footer Hitam */
 footer {
@@ -235,8 +235,8 @@ footer {
   .brand-dailyco img { width: 78px; }
   .brand-timezone img { width: 90px; }
   .brand-gojek img { width: 65px; }
-  .brand-iss img { width: 85px;}
-  .brand-aos img { width: 90px;}
+  .brand-iss img { width: 150px;}
+  .brand-aos img { width: 150px;}
 }
 
 
