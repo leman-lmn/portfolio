@@ -186,10 +186,12 @@ nav a {
 
 /* Ukuran Khusus Tiap Brand */
 .brand-astro img { width: 95px; }
-.brand-shirato img { width: 110px; }
+.brand-shirato img { width: 150px; }
 .brand-dailyco img { width: 100px; }
 .brand-timezone img { width: 115px; }
 .brand-gojek img { width: 80px; }
+.brand-iss img { width: 115px; }
+.brand-aos img { width: 80px;}
 
 /* Footer Hitam */
 footer {
@@ -229,7 +231,7 @@ footer {
   }
 
   .brand-astro img { width: 75px; }
-  .brand-shirato img { width: ; }
+  .brand-shirato img { width: 85px; }
   .brand-dailyco img { width: 78px; }
   .brand-timezone img { width: 90px; }
   .brand-gojek img { width: 65px; }
