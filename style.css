@@ -285,8 +285,8 @@ nav a {
 .brand img {
   width: auto;
   height: auto;
-  max-width: 100%;
-  max-height: 100%;
+  max-width: 150%;
+  max-height: 150%;
   object-fit: contain;
   border-radius: 8px;
 }
@@ -298,11 +298,11 @@ nav a {
    ========================================================= */
 
 .brand-astro img {
-  width: 150px;
+  width: 110px;
 }
 
 .brand-shirato img {
-  width: 150px;
+  width: 115px;
 }
 
 .brand-dailyco img {
@@ -318,11 +318,11 @@ nav a {
 }
 
 .brand-iss img {
-  width: 200px;
+  width: 115px;
 }
 
 .brand-aos img {
-  width: 200px;
+  width: 115px;
 }
 
 
