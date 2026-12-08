@@ -134,6 +134,7 @@ nav a {
 }
 
 .box {
+  min-width: 165px;
   padding: 16px 24px;
   background: #fff;
   color: #000;
@@ -189,33 +190,13 @@ nav a {
 }
 
 /* Ukuran Khusus Tiap Brand */
-.brand-astro img {
-  width: 95px;
-}
-
-.brand-shirato img {
-  width: 150px;
-}
-
-.brand-dailyco img {
-  width: 100px;
-}
-
-.brand-timezone img {
-  width: 115px;
-}
-
-.brand-gojek img {
-  width: 100px;
-}
-
-.brand-iss img {
-  width: 115px;
-}
-
-.brand-aos img {
-  width: 100px;
-}
+.brand-astro img { width: 95px; }
+.brand-shirato img { width: 150px; }
+.brand-dailyco img { width: 100px; }
+.brand-timezone img { width: 115px; }
+.brand-gojek img { width: 100px; }
+.brand-iss img { width: 115px; }
+.brand-aos img { width: 100px; }
 
 /* Footer Hitam */
 footer {
@@ -227,17 +208,33 @@ footer {
 /* Tampilan HP / Mobile */
 @media (max-width: 768px) {
   header {
+    padding: 12px 6%;
     gap: 12px;
   }
 
+  nav a {
+    margin-left: 10px;
+  }
+
   .hero {
+    min-height: 0;
     flex-direction: column;
-    padding: 30px 6% 45px;
+    padding: 28px 6% 48px;
     text-align: center;
   }
 
   .text h1 {
     font-size: 38px;
+  }
+
+  .text p {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .btns {
+    display: flex;
+    justify-content: center;
   }
 
   .btns a {
@@ -251,39 +248,50 @@ footer {
     margin-top: 10px;
   }
 
+  .about {
+    padding: 50px 6% 55px;
+  }
+
+  .box-wrap {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .box {
+    width: 165px;
+    min-width: 165px;
+  }
+
+  .box-wrap .box:last-child {
+    margin-top: 2px;
+  }
+
   .brand-logos {
-    gap: 18px;
+    max-width: 410px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    gap: 18px 12px;
   }
 
   .brand {
-    height: 45px;
+    width: 120px;
+    height: 50px;
   }
 
-  .brand-astro img {
-    width: 75px;
-  }
+  .brand-astro img { width: 75px; }
+  .brand-shirato img { width: 92px; }
+  .brand-dailyco img { width: 78px; }
+  .brand-timezone img { width: 90px; }
+  .brand-gojek img { width: 65px; }
+  .brand-iss img { width: 100px; }
 
-  .brand-shirato img {
-    width: 85px;
-  }
-
-  .brand-dailyco img {
-    width: 78px;
-  }
-
-  .brand-timezone img {
-    width: 90px;
-  }
-
-  .brand-gojek img {
-    width: 65px;
-  }
-
-  .brand-iss img {
-    width: 100px;
+  .brand-aos {
+    grid-column: 1 / -1;
   }
 
   .brand-aos img {
-    width: 100px;
+    width: 140px;
   }
 }

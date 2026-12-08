@@ -3,86 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio Leman: pengalaman operasional dapur dan outlet, efisiensi alur kerja, serta konsistensi mutu.">
-  <meta name="theme-color" content="#ffcc00">
-  <title>Leman — Portfolio</title>
+  <title>Leman - Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="#home" aria-label="Leman — ke halaman utama">L</a>
 
-    <nav class="site-nav" aria-label="Navigasi utama">
-      <a href="#home">Home</a>
+  <header>
+    <div class="logo">L</div>
+    <nav>
+      <a href="#">Home</a>
       <a href="#about">About</a>
-      <a href="https://wa.me/6285722434334" target="_blank" rel="noopener noreferrer">Contact</a>
+      <a href="https://wa.me/6285722434334">Contact</a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Portfolio</p>
-        <h1 id="hero-title">Hello,<br>I'm LMN</h1>
-        <p class="hero-role">Kitchen Operations <span aria-hidden="true">|</span> ASTRO</p>
-        <p class="hero-description">
-          Lebih dari 5 tahun di operasional dapur dan outlet—fokus pada efisiensi alur kerja,
-          konsistensi mutu, dan eksekusi harian yang rapi.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://wa.me/6285722434334" target="_blank" rel="noopener noreferrer">Chat</a>
-          <a class="button button-outline" href="leman-cv.pdf" download>Download CV</a>
-        </div>
+  <section class="hero">
+    <div class="text">
+      <h1>Hello,<br>I'm LMN</h1>
+      <b>Ops | ASTRO</b>
+      <p>Lebih dari 5 tahun di operasional dapur dan outlet—fokus pada efisiensi alur kerja, konsistensi mutu, dan eksekusi harian yang rapi.</p>
+      <div class="btns">
+        <a class="btn-fill" href="https://wa.me/6285722434334">Chat</a>
+        <a class="btn-line" href="leman-cv.pdf">Download CV</a>
       </div>
+    </div>
+    <div class="photo">
+      <img src="l-volos1.jpg" alt="Foto Leman">
+    </div>
+  </section>
 
-      <div class="hero-photo">
-        <img src="l-volos1.jpg" alt="Foto Leman" fetchpriority="high">
+  <section class="about" id="about">
+    <h2>About me</h2>
+    <p>Tidak mengejar kesempurnaan yang rumit. Saya berfokus pada sistem kerja yang efisien, terukur, dan konsisten memenuhi standar.</p>
+
+    <div class="box-wrap">
+      <div class="box"><b>6+ Years</b>Experience</div>
+      <div class="box"><b>5+</b>Outlets Managed</div>
+      <div class="box"><b>3+</b>F&amp;B Brands</div>
+    </div>
+
+    <div class="brands">
+      <span>Operational Experience At</span>
+      <div class="brand-logos">
+        <div class="brand brand-astro"><img src="astro.png" alt="ASTRO"></div>
+        <div class="brand brand-shirato"><img src="shirato.png" alt="Shirato"></div>
+        <div class="brand brand-dailyco"><img src="dailyco.png" alt="DailyCo"></div>
+        <div class="brand brand-timezone"><img src="timezone.png" alt="Timezone"></div>
+        <div class="brand brand-gojek"><img src="gojek.png" alt="Gojek"></div>
+        <div class="brand brand-iss"><img src="iss-logo.png" alt="ISS"></div>
+        <div class="brand brand-aos"><img src="aos-logo.png" alt="AOS"></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="section-heading">
-        <p class="eyebrow">Tentang saya</p>
-        <h2 id="about-title">About me</h2>
-        <p>
-          Tidak mengejar kesempurnaan yang rumit. Saya berfokus pada sistem kerja yang efisien,
-          terukur, dan konsisten memenuhi standar.
-        </p>
-      </div>
+  <footer></footer>
 
-      <div class="stats" aria-label="Ringkasan pengalaman">
-        <div class="stat-card">
-          <strong>6+ Tahun</strong>
-          <span>Pengalaman</span>
-        </div>
-        <div class="stat-card">
-          <strong>5+ Outlet</strong>
-          <span>Outlet dikelola</span>
-        </div>
-        <div class="stat-card">
-          <strong>3+ Brand</strong>
-          <span>F&amp;B</span>
-        </div>
-      </div>
-
-      <div class="brands" aria-labelledby="brands-title">
-        <h3 id="brands-title">Operational experience at</h3>
-        <div class="brand-logos">
-          <div class="brand brand-astro"><img src="astro.png" alt="ASTRO" loading="lazy"></div>
-          <div class="brand brand-shirato"><img src="shirato.png" alt="Shirato" loading="lazy"></div>
-          <div class="brand brand-dailyco"><img src="dailyco.png" alt="DailyCo" loading="lazy"></div>
-          <div class="brand brand-timezone"><img src="timezone.png" alt="Timezone" loading="lazy"></div>
-          <div class="brand brand-gojek"><img src="gojek.png" alt="Gojek" loading="lazy"></div>
-          <div class="brand brand-iss"><img src="iss-logo.png" alt="ISS" loading="lazy"></div>
-          <div class="brand brand-aos"><img src="aos-logo.png" alt="AOS" loading="lazy"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; Leman. Dibuat dengan sederhana dan sepenuh hati.</p>
-  </footer>
 </body>
 </html>
