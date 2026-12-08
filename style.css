@@ -4,12 +4,6 @@
    logo brand, footer, dan tampilan mobile.
    ========================================================= */
 
-
-/* =========================================================
-   1. PENGATURAN DASAR
-   Menghapus margin bawaan browser.
-   ========================================================= */
-
 * {
   margin: 0;
   padding: 0;
@@ -21,12 +15,6 @@ body {
   background: #111;
 }
 
-
-/* =========================================================
-   2. HEADER
-   Bagian atas berwarna kuning berisi logo dan navigasi.
-   ========================================================= */
-
 header {
   background: #FFCC00;
   display: flex;
@@ -34,12 +22,6 @@ header {
   align-items: center;
   padding: 15px 6%;
 }
-
-
-/* =========================================================
-   3. LOGO BULAT
-   Logo "L" di bagian kiri header.
-   ========================================================= */
 
 .logo {
   width: 35px;
@@ -52,12 +34,6 @@ header {
   font-weight: bold;
 }
 
-
-/* =========================================================
-   4. NAVIGASI
-   Mengatur warna, jarak, dan jenis tulisan menu.
-   ========================================================= */
-
 nav a {
   margin-left: 15px;
   color: #000;
@@ -65,12 +41,6 @@ nav a {
   font-weight: bold;
   text-decoration: none;
 }
-
-
-/* =========================================================
-   5. SECTION HERO
-   Bagian utama berwarna kuning berisi teks dan foto.
-   ========================================================= */
 
 .hero {
   background: #FFCC00;
@@ -80,12 +50,6 @@ nav a {
   gap: 30px;
   padding: 40px 6%;
 }
-
-
-/* =========================================================
-   6. TEKS HERO
-   Mengatur judul, jabatan, dan deskripsi profil.
-   ========================================================= */
 
 .text h1 {
   font-size: 45px;
@@ -106,12 +70,6 @@ nav a {
   line-height: 1.5;
 }
 
-
-/* =========================================================
-   7. TOMBOL HERO
-   Mengatur tombol Chat dan Download CV.
-   ========================================================= */
-
 .btns a {
   display: inline-block;
   margin-right: 8px;
@@ -122,33 +80,15 @@ nav a {
   text-decoration: none;
 }
 
-
-/* =========================================================
-   8. TOMBOL ISI HITAM
-   Digunakan oleh tombol Chat.
-   ========================================================= */
-
 .btn-fill {
   background: #000;
   color: #fff;
 }
 
-
-/* =========================================================
-   9. TOMBOL OUTLINE
-   Digunakan oleh tombol Download CV.
-   ========================================================= */
-
 .btn-line {
   border: 1.5px solid #000;
   color: #000;
 }
-
-
-/* =========================================================
-   10. FOTO PROFIL
-   Bingkai foto berwarna hitam dengan bayangan.
-   ========================================================= */
 
 .photo {
   width: 320px;
@@ -169,12 +109,6 @@ nav a {
   object-fit: cover;
 }
 
-
-/* =========================================================
-   11. SECTION ABOUT
-   Bagian biru berisi deskripsi dan pengalaman.
-   ========================================================= */
-
 .about {
   background: #2D5BFF;
   color: #fff;
@@ -194,24 +128,12 @@ nav a {
   line-height: 1.5;
 }
 
-
-/* =========================================================
-   12. PEMBUNGkus KARTU STATISTIK
-   Menata tiga kartu pengalaman secara horizontal.
-   ========================================================= */
-
 .box-wrap {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 15px;
 }
-
-
-/* =========================================================
-   13. KARTU STATISTIK
-   Kartu putih berisi angka pengalaman.
-   ========================================================= */
 
 .box {
   padding: 16px 24px;
@@ -231,12 +153,6 @@ nav a {
   font-size: 14px;
 }
 
-
-/* =========================================================
-   14. SECTION BRAND
-   Bagian berisi tulisan dan kumpulan logo pengalaman.
-   ========================================================= */
-
 .brands {
   margin-top: 45px;
   text-align: center;
@@ -249,12 +165,6 @@ nav a {
   font-size: 12px;
 }
 
-
-/* =========================================================
-   15. PEMBUNGkus LOGO BRAND
-   Menyusun semua logo secara terpusat dan responsif.
-   ========================================================= */
-
 .brand-logos {
   display: flex;
   align-items: center;
@@ -263,73 +173,51 @@ nav a {
   gap: 24px;
 }
 
-
-/* =========================================================
-   16. KOTAK LOGO BRAND
-   Mengatur tinggi area setiap logo.
-   ========================================================= */
-
 .brand {
-  height: 60px;
+  min-height: 80px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-
-/* =========================================================
-   17. GAMBAR LOGO BRAND
-   Mengatur agar gambar logo tidak terpotong.
-   ========================================================= */
-
+/* Do not constrain images here; each logo has its own explicit width below. */
 .brand img {
+  display: block;
   width: auto;
   height: auto;
-  max-width: 150%;
-  max-height: 150%;
+  max-width: none;
+  max-height: none;
   object-fit: contain;
   border-radius: 8px;
 }
 
-
-/* =========================================================
-   18. UKURAN KHUSUS LOGO DESKTOP
-   Mengatur ukuran logo satu per satu.
-   ========================================================= */
-
 .brand-astro img {
-  width: 110px;
+  width: 140px;
 }
 
 .brand-shirato img {
-  width: 115px;
+  width: 150px;
 }
 
 .brand-dailyco img {
-  width: 110px;
+  width: 140px;
 }
 
 .brand-timezone img {
-  width: 125px;
+  width: 160px;
 }
 
 .brand-gojek img {
-  width: 95px;
+  width: 125px;
 }
 
 .brand-iss img {
-  width: 200px;
+  width: 250px;
 }
 
 .brand-aos img {
-  width: 200px;
+  width: 250px;
 }
-
-
-/* =========================================================
-   19. FOOTER
-   Bagian hitam paling bawah halaman.
-   ========================================================= */
 
 footer {
   width: 100%;
@@ -337,36 +225,25 @@ footer {
   background: #111;
 }
 
-
-/* =========================================================
-   20. TAMPILAN MOBILE
-   Perubahan layout untuk layar maksimal 768px.
-   ========================================================= */
-
 @media (max-width: 768px) {
-  /* Menambahkan jarak pada header saat di layar kecil */
   header {
     gap: 12px;
   }
 
-  /* Menempatkan teks dan foto secara vertikal */
   .hero {
     flex-direction: column;
     padding: 30px 6% 45px;
     text-align: center;
   }
 
-  /* Mengurangi ukuran judul pada layar kecil */
   .text h1 {
     font-size: 38px;
   }
 
-  /* Mengurangi jarak antar tombol */
   .btns a {
     margin: 4px;
   }
 
-  /* Mengubah ukuran foto agar sesuai layar ponsel */
   .photo {
     width: min(260px, 80vw);
     height: auto;
@@ -374,42 +251,39 @@ footer {
     margin-top: 10px;
   }
 
-  /* Menyederhanakan jarak antar logo */
   .brand-logos {
     gap: 18px;
   }
 
-  /* Mengurangi tinggi area logo */
   .brand {
-    height: 45px;
+    min-height: 65px;
   }
 
-  /* Ukuran khusus logo pada tampilan mobile */
   .brand-astro img {
-    width: 75px;
+    width: 110px;
   }
 
   .brand-shirato img {
-    width: 85px;
+    width: 125px;
   }
 
   .brand-dailyco img {
-    width: 78px;
+    width: 115px;
   }
 
   .brand-timezone img {
-    width: 90px;
+    width: 140px;
   }
 
   .brand-gojek img {
-    width: 95px;
+    width: 130px;
   }
 
   .brand-iss img {
-    width: 200px;
+    width: min(240px, 80vw);
   }
 
   .brand-aos img {
-    width: 200px;
+    width: min(240px, 80vw);
   }
-  }
+}
