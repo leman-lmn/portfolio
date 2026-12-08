@@ -194,7 +194,7 @@ nav a {
 }
 
 .brand-astro img {
-  width: 120px;
+  width: 140px;
 }
 
 .brand-shirato img {
@@ -202,11 +202,11 @@ nav a {
 }
 
 .brand-dailyco img {
-  width: 110px;
+  width: 120px;
 }
 
 .brand-psp img {
-   width: 100px;
+   width: 110px;
 } 
 
 .brand-breadlife {
@@ -214,16 +214,16 @@ nav a {
 }
 
 .brand-timezone img {
-  width: 130px;
+  width: 145px;
 }
 
 .brand-gojek img {
-  width: 80px;
+  width: 90px;
 }
 
 /* ISS diperbesar agar jelas terlihat dibanding ukuran sebelumnya. */
 .brand-iss {
-  width: 300px;
+  width: 180px;
 }
 
 .brand-iss img {
@@ -233,7 +233,7 @@ nav a {
 }
 
 .brand-aos img {
-  width: 298px;
+  width: 200px;
 }
 
 /* Footer */
@@ -278,7 +278,7 @@ footer {
   }
 
   .brand-astro img {
-    width: 75px;
+    width: 80px;
   }
 
   .brand-shirato img {
@@ -286,22 +286,22 @@ footer {
   }
 
   .brand-dailyco img {
-    width: 78px;
+    width: 80px;
   }
 
    .brand-psp img {
-      width: 80px;
+      width: 90px;
    }
 
    .brand-breadlife img{
-      width:80px;
+      width:78px;
    }
 
   .brand-iss img{
-    width: min(180px, 45vw);
+    width: min(100px, 45vw);
   }
 
   .brand-aos img {
-    max-width: 90vw;
+    width: 100px;
   }
 }
