@@ -288,7 +288,7 @@ nav a {
 }
 
 .brand-iss img {
-  width: 320px;
+  width: 360px;
   max-width: 95vw;
   height: auto;
   transform: scale(1.25);
@@ -296,7 +296,7 @@ nav a {
 }
 
 .brand-aos img {
-  width: 300px;
+  width: 340px;
 }
 
 /* =========================================================
@@ -379,10 +379,11 @@ footer {
   }
 
   .brand-iss img {
-    width: 80px;
+    width: 110px;
   }
 
   .brand-aos img {
-    width: 300px;
+    width: 340px;
+     max-width: 90vw;
   }
    }
