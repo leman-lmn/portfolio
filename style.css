@@ -257,8 +257,8 @@ nav a {
 .brand img {
   width: auto;
   height: auto;
-  max-width: 150%;
-  max-height: 150%;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   border-radius: 8px;
 }
@@ -268,11 +268,11 @@ nav a {
    Mengatur lebar masing-masing logo pada layar desktop.
    ========================================================= */
 .brand-astro img {
-  width: 110px;
+  width: 120px;
 }
 
 .brand-shirato img {
-  width: 115px;
+  width: 110px;
 }
 
 .brand-dailyco img {
@@ -280,19 +280,19 @@ nav a {
 }
 
 .brand-timezone img {
-  width: 125px;
+  width: 130px;
 }
 
 .brand-gojek img {
-  width: 95px;
+  width: 80px;
 }
 
 .brand-iss img {
-  width: 200px;
+  width: 300px;
 }
 
 .brand-aos img {
-  width: 200px;
+  width: 300px;
 }
 
 /* =========================================================
@@ -367,18 +367,18 @@ footer {
   }
 
   .brand-timezone img {
-    width: 90px;
+    width: 130px;
   }
 
   .brand-gojek img {
-    width: 95px;
+    width: 80px;
   }
 
   .brand-iss img {
-    width: 200px;
+    width: 300px;
   }
 
   .brand-aos img {
-    width: 200px;
+    width: 300px;
   }
    }
