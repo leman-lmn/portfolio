@@ -214,9 +214,9 @@ nav a {
 }
 
 .brand-iss img {
-  width: 360px;
+  width: 110px;
   max-width: 95vw;
-  transform: scale(1.25);
+  transform: none;
 }
 
 .brand-aos img {
