@@ -1,15 +1,30 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+  <!-- Menentukan charset agar karakter Indonesia tampil dengan benar. -->
   <meta charset="UTF-8">
+
+  <!-- Menyesuaikan tampilan halaman dengan lebar layar perangkat. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Menetapkan judul halaman yang tampil pada tab browser. -->
   <title>Leman - Portfolio</title>
+
+  <!-- Menghubungkan HTML dengan file CSS untuk mengatur tampilan. -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+  <!-- =========================================================
+       1. HEADER
+       Bagian atas berisi logo dan menu navigasi.
+       ========================================================= -->
   <header>
+    <!-- Logo identitas Leman. -->
     <div class="logo">L</div>
+
+    <!-- Menu navigasi ke bagian halaman atau kontak WhatsApp. -->
     <nav>
       <a href="#">Home</a>
       <a href="#about">About</a>
@@ -17,46 +32,106 @@
     </nav>
   </header>
 
+  <!-- =========================================================
+       2. HERO SECTION
+       Bagian utama berisi perkenalan dan foto profil.
+       ========================================================= -->
   <section class="hero">
+    <!-- Teks perkenalan dan tombol tindakan. -->
     <div class="text">
       <h1>Hello,<br>I'm LMN</h1>
       <b>Ops | ASTRO</b>
-      <p>Lebih dari 5 tahun di operasional dapur dan outlet—fokus pada efisiensi alur kerja, konsistensi mutu, dan eksekusi harian yang rapi.</p>
+
+      <!-- Deskripsi singkat pengalaman profesional. -->
+      <p>
+        Lebih dari 5 tahun di operasional dapur dan outlet—fokus pada
+        efisiensi alur kerja, konsistensi mutu, dan eksekusi harian
+        yang rapi.
+      </p>
+
+      <!-- Tombol untuk menghubungi dan mengunduh CV. -->
       <div class="btns">
         <a class="btn-fill" href="https://wa.me/6285722434334">Chat</a>
         <a class="btn-line" href="leman-cv.pdf">Download CV</a>
       </div>
     </div>
+
+    <!-- Foto profil dengan bingkai dan bayangan. -->
     <div class="photo">
       <img src="l-volos1.jpg" alt="Foto Leman">
     </div>
   </section>
 
+  <!-- =========================================================
+       3. ABOUT SECTION
+       Bagian deskripsi profil, statistik, dan pengalaman brand.
+       ========================================================= -->
   <section class="about" id="about">
+    <!-- Judul bagian tentang saya. -->
     <h2>About me</h2>
-    <p>Tidak mengejar kesempurnaan yang rumit. Saya berfokus pada sistem kerja yang efisien, terukur, dan konsisten memenuhi standar.</p>
 
+    <!-- Ringkasan pendek filosofi kerja. -->
+    <p>
+      Tidak mengejar kesempurnaan yang rumit. Saya berfokus pada sistem
+      kerja yang efisien, terukur, dan konsisten memenuhi standar.
+    </p>
+
+    <!-- =====================================================
+         4. KARTU STATISTIK
+         Menampilkan ringkasan pengalaman dalam bentuk kartu.
+         ===================================================== -->
     <div class="box-wrap">
       <div class="box"><b>6+ Years</b>Experience</div>
       <div class="box"><b>5+</b>Outlets Managed</div>
       <div class="box"><b>3+</b>F&amp;B Brands</div>
     </div>
 
+    <!-- =====================================================
+         5. LOGO BRAND
+         Menampilkan brand tempat pengalaman pernah dijalani.
+         ===================================================== -->
     <div class="brands">
+      <!-- Teks pengantar daftar logo brand. -->
       <span>Operational Experience At</span>
+
+      <!-- Kumpulan logo pengalaman operasional. -->
       <div class="brand-logos">
-        <div class="brand brand-astro"><img src="astro.png" alt="ASTRO"></div>
-        <div class="brand brand-shirato"><img src="shirato.png" alt="Shirato"></div>
-        <div class="brand brand-dailyco"><img src="dailyco.png" alt="DailyCo"></div>
-        <div class="brand brand-timezone"><img src="timezone.png" alt="Timezone"></div>
-        <div class="brand brand-gojek"><img src="gojek.png" alt="Gojek"></div>
-        <div class="brand brand-iss"><img src="iss-logo.png" alt="ISS"></div>
-        <div class="brand brand-aos"><img src="aos-logo.png" alt="AOS"></div>
+        <div class="brand brand-astro">
+          <img src="astro.png" alt="ASTRO">
+        </div>
+
+        <div class="brand brand-shirato">
+          <img src="shirato.png" alt="Shirato">
+        </div>
+
+        <div class="brand brand-dailyco">
+          <img src="dailyco.png" alt="DailyCo">
+        </div>
+
+        <div class="brand brand-timezone">
+          <img src="timezone.png" alt="Timezone">
+        </div>
+
+        <div class="brand brand-gojek">
+          <img src="gojek.png" alt="Gojek">
+        </div>
+
+        <div class="brand brand-iss">
+          <img src="iss-logo.png" alt="ISS">
+        </div>
+
+        <div class="brand brand-aos">
+          <img src="aos-logo.png" alt="AOS">
+        </div>
       </div>
     </div>
   </section>
 
-  <footer></footer>
+  <!-- =========================================================
+       6. FOOTER
+       Bagian akhir halaman berwarna hitam.
+       ========================================================= -->
+  <footer>Di buat sepenuh hati </footer>
 
 </body>
 </html>
