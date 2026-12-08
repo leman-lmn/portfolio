@@ -306,23 +306,23 @@ nav a {
 }
 
 .brand-dailyco img {
-  width: 100px;
+  width: 110px;
 }
 
 .brand-timezone img {
-  width: 115px;
+  width: 125px;
 }
 
 .brand-gojek img {
-  width: 100px;
+  width: 95px;
 }
 
 .brand-iss img {
-  width: 115px;
+  width: 200px;
 }
 
 .brand-aos img {
-  width: 115px;
+  width: 200px;
 }
 
 
@@ -402,14 +402,14 @@ footer {
   }
 
   .brand-gojek img {
-    width: 65px;
+    width: 95px;
   }
 
   .brand-iss img {
-    width: 100px;
+    width: 200px;
   }
 
   .brand-aos img {
-    width: 100px;
+    width: 200px;
   }
   }
