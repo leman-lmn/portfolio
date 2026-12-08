@@ -211,12 +211,13 @@ nav a {
   width: 125px;
 }
 
+/* Diperbesar agar logo ISS dan AOS lebih menonjol di desktop. */
 .brand-iss img {
-  width: 250px;
+  width: 340px;
 }
 
 .brand-aos img {
-  width: 250px;
+  width: 340px;
 }
 
 footer {
@@ -279,11 +280,12 @@ footer {
     width: 130px;
   }
 
+  /* Batasi logo besar mengikuti lebar layar ponsel. */
   .brand-iss img {
-    width: min(240px, 80vw);
+    width: min(300px, 88vw);
   }
 
   .brand-aos img {
-    width: min(240px, 80vw);
+    width: min(300px, 88vw);
   }
 }
