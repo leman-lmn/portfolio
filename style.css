@@ -1,7 +1,6 @@
-/* =========================================================
+/* =========================================
    1. PENGATURAN DASAR
-   Mengatur semua elemen agar margin dan ukuran konsisten.
-   ========================================================= */
+   ========================================= */
 
 * {
   margin: 0;
@@ -17,21 +16,25 @@ body {
   min-width: 320px;
   background: #111;
   color: #111;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 img {
-  display: block;
   max-width: 100%;
+  display: block;
+}
+
+a:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 4px;
 }
 
 
-/* =========================================================
-   2. HEADER DAN NAVIGASI
-   Bagian atas berwarna kuning.
-   ========================================================= */
+/* =========================================
+   2. HEADER
+   ========================================= */
 
-header {
+.site-header {
   min-height: 65px;
   padding: 15px 6%;
   display: flex;
@@ -46,35 +49,35 @@ header {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #000;
+  background: #111;
   color: #ffcc00;
+  font-size: 16px;
   font-weight: bold;
   text-decoration: none;
 }
 
-nav {
+.site-nav {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-nav a {
-  color: #000;
+.site-nav a {
+  color: #111;
   font-size: 14px;
   font-weight: bold;
   text-decoration: none;
 }
 
-nav a:hover {
+.site-nav a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
 
-/* =========================================================
-   3. BAGIAN HERO
-   Judul, deskripsi, tombol, dan foto profil.
-   ========================================================= */
+/* =========================================
+   3. HERO
+   ========================================= */
 
 .hero {
   min-height: 520px;
@@ -86,45 +89,54 @@ nav a:hover {
   background: #ffcc00;
 }
 
-.text {
+.hero-copy {
   max-width: 460px;
 }
 
-.text h1 {
-  margin-bottom: 10px;
+.eyebrow {
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
   font-size: 45px;
   line-height: 1;
 }
 
-.text b {
-  display: block;
+.hero-role {
   margin: 10px 0 5px;
   font-size: 13px;
+  font-weight: bold;
 }
 
-.text p {
+.hero-description {
   max-width: 460px;
-  margin-bottom: 15px;
+  margin: 0 0 15px;
   font-size: 13px;
   line-height: 1.5;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 
-/* =========================================================
-   4. TOMBOL CHAT DAN DOWNLOAD CV
-   ========================================================= */
+/* =========================================
+   4. TOMBOL HERO
+   ========================================= */
 
-.btns {
+.hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.btns a {
+.button {
   min-width: 74px;
   min-height: 40px;
   padding: 10px 16px;
+  border: 1.5px solid #111;
   border-radius: 22px;
   display: inline-flex;
   align-items: center;
@@ -134,47 +146,44 @@ nav a:hover {
   text-decoration: none;
 }
 
-.btn-fill {
-  border: 1.5px solid #000;
-  background: #000;
+.button-primary {
+  background: #111;
   color: #fff;
 }
 
-.btn-line {
-  border: 1.5px solid #000;
+.button-outline {
   background: transparent;
-  color: #000;
+  color: #111;
 }
 
 
-/* =========================================================
+/* =========================================
    5. FOTO PROFIL
-   ========================================================= */
+   ========================================= */
 
-.photo {
+.hero-photo {
   width: 320px;
   height: 420px;
   flex-shrink: 0;
   overflow: hidden;
-  border: 4px solid #000;
+  border: 4px solid #111;
   border-radius: 20px;
   background: #fff;
   box-shadow:
-    12px 12px 0 #000,
+    12px 12px 0 #111,
     0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
-.photo img {
+.hero-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
 
-/* =========================================================
+/* =========================================
    6. BAGIAN ABOUT
-   Deskripsi dan informasi profil.
-   ========================================================= */
+   ========================================= */
 
 .about {
   padding: 50px 6% 60px;
@@ -183,11 +192,17 @@ nav a:hover {
   text-align: center;
 }
 
-.about h2 {
-  margin-bottom: 10px;
+.section-heading {
+  max-width: 520px;
+  margin: 0 auto;
 }
 
-.about p {
+.section-heading h2 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.section-heading p:last-child {
   max-width: 450px;
   margin: 0 auto 24px;
   font-size: 12px;
@@ -196,52 +211,56 @@ nav a:hover {
 }
 
 
-/* =========================================================
-   7. KARTU PENGALAMAN
-   ========================================================= */
+/* =========================================
+   7. KARTU STATISTIK
+   ========================================= */
 
-.box-wrap {
+.stats {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-.box {
+.stat-card {
   min-width: 165px;
   padding: 16px 24px;
-  border: 2px solid #000;
+  border: 2px solid #111;
   border-radius: 14px;
   background: #fff;
-  color: #000;
+  color: #111;
   font-size: 12px;
   box-shadow:
-    6px 6px 0 #000,
+    6px 6px 0 #111,
     0 10px 20px rgba(0, 0, 0, 0.25);
 }
 
-.box b {
+.stat-card strong,
+.stat-card span {
   display: block;
-  margin-bottom: 2px;
+}
+
+.stat-card strong {
+  margin-bottom: 4px;
   font-size: 14px;
 }
 
 
-/* =========================================================
-   8. LOGO BRAND PENGALAMAN
-   Semua logo memiliki kotak ukuran yang sama.
-   ========================================================= */
+/* =========================================
+   8. LOGO BRAND
+   Semua logo memiliki area visual seragam.
+   ========================================= */
 
 .brands {
   margin-top: 45px;
   text-align: center;
 }
 
-.brands span {
-  display: block;
-  margin-bottom: 24px;
+.brands h3 {
+  margin: 0 0 24px;
   font-size: 12px;
   opacity: 0.75;
+  text-transform: uppercase;
 }
 
 .brand-logos {
@@ -273,32 +292,39 @@ nav a:hover {
 }
 
 
-/* =========================================================
+/* =========================================
    9. FOOTER
-   ========================================================= */
+   ========================================= */
 
-footer {
-  width: 100%;
+.site-footer {
   height: 35px;
+  display: grid;
+  place-items: center;
   background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: 11px;
+  opacity: 0.7;
 }
 
 
-/* =========================================================
-   10. TAMPILAN TABLET DAN PONSEL
-   Aktif pada layar maksimal 768px.
-   ========================================================= */
+/* =========================================
+   10. MOBILE
+   ========================================= */
 
 @media (max-width: 768px) {
-  header {
+  .site-header {
     gap: 12px;
   }
 
-  nav {
+  .site-nav {
     gap: 12px;
   }
 
-  nav a {
+  .site-nav a {
     font-size: 13px;
   }
 
@@ -309,40 +335,32 @@ footer {
     text-align: center;
   }
 
-  .text h1 {
-    font-size: 38px;
+  .hero-copy {
+    width: 100%;
   }
 
-  .text p {
+  .hero-description {
     margin-right: auto;
     margin-left: auto;
   }
 
-  .btns {
+  .hero-actions {
     justify-content: center;
   }
 
-  .btns a {
-    margin: 4px;
-  }
-
-  .photo {
+  .hero-photo {
     width: min(260px, 80vw);
     height: auto;
     aspect-ratio: 260 / 340;
     margin-top: 10px;
   }
 
-  .box-wrap {
+  .stats {
     gap: 12px;
   }
 
-  .box {
+  .stat-card {
     min-width: 145px;
-  }
-
-  .brands {
-    margin-top: 38px;
   }
 
   .brand-logos {
@@ -362,21 +380,20 @@ footer {
 }
 
 
-/* =========================================================
-   11. TAMAPILAN PONSEL KECIL
-   Aktif pada layar maksimal 420px.
-   ========================================================= */
+/* =========================================
+   11. PONSEL KECIL
+   ========================================= */
 
 @media (max-width: 420px) {
-  header {
+  .site-header {
     min-height: 58px;
   }
 
-  nav {
+  .site-nav {
     gap: 8px;
   }
 
-  nav a {
+  .site-nav a {
     font-size: 12px;
   }
 
@@ -385,16 +402,16 @@ footer {
     padding-left: 5%;
   }
 
-  .text h1 {
+  .hero h1 {
     font-size: 36px;
   }
 
-  .box-wrap {
+  .stats {
     flex-direction: column;
     align-items: center;
   }
 
-  .box {
+  .stat-card {
     width: 170px;
   }
 
