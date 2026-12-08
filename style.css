@@ -205,6 +205,14 @@ nav a {
   width: 110px;
 }
 
+.brand-psp img {
+   width: 100px;
+} 
+
+.brand-breadlife {
+   width: 100px;
+}
+
 .brand-timezone img {
   width: 130px;
 }
@@ -215,7 +223,7 @@ nav a {
 
 /* ISS diperbesar agar jelas terlihat dibanding ukuran sebelumnya. */
 .brand-iss {
-  width: 220px;
+  width: 320px;
 }
 
 .brand-iss img {
@@ -281,7 +289,15 @@ footer {
     width: 78px;
   }
 
-  .brand-iss {
+   .brand-psp img {
+      width: 80px;
+   }
+
+   .brand-breadlife img{
+      width:80px;
+   }
+
+  .brand-iss img{
     width: min(180px, 45vw);
   }
 
