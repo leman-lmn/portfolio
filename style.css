@@ -1,432 +1,289 @@
-/* =========================================
-   1. PENGATURAN DASAR
-   ========================================= */
-
+/* Leman Portfolio - Simple & Clean */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
-  min-width: 320px;
+  font-family: Arial, sans-serif;
   background: #111;
-  color: #111;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
-img {
-  max-width: 100%;
-  display: block;
-}
-
-a:focus-visible {
-  outline: 3px solid #111;
-  outline-offset: 4px;
-}
-
-
-/* =========================================
-   2. HEADER
-   ========================================= */
-
-.site-header {
-  min-height: 65px;
-  padding: 15px 6%;
+/* Header & Navigasi */
+header {
+  background: #FFCC00;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  background: #ffcc00;
+  align-items: center;
+  padding: 15px 6%;
 }
 
 .logo {
   width: 35px;
   height: 35px;
+  background: #000;
+  color: #FFCC00;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #111;
-  color: #ffcc00;
-  font-size: 16px;
   font-weight: bold;
-  text-decoration: none;
 }
 
-.site-nav {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.site-nav a {
-  color: #111;
+nav a {
+  margin-left: 15px;
+  color: #000;
   font-size: 14px;
   font-weight: bold;
   text-decoration: none;
 }
 
-.site-nav a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-
-/* =========================================
-   3. HERO
-   ========================================= */
-
+/* Hero Kuning */
 .hero {
-  min-height: 520px;
-  padding: 40px 6%;
+  background: #FFCC00;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  background: #ffcc00;
+  padding: 40px 6%;
 }
 
-.hero-copy {
-  max-width: 460px;
-}
-
-.eyebrow {
-  margin-bottom: 8px;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.hero h1 {
-  margin: 0 0 10px;
+.text h1 {
   font-size: 45px;
   line-height: 1;
 }
 
-.hero-role {
+.text b {
+  display: block;
   margin: 10px 0 5px;
   font-size: 13px;
-  font-weight: bold;
 }
 
-.hero-description {
+.text p {
   max-width: 460px;
-  margin: 0 0 15px;
+  margin-bottom: 15px;
+  opacity: 0.7;
   font-size: 13px;
   line-height: 1.5;
-  opacity: 0.75;
 }
 
-
-/* =========================================
-   4. TOMBOL HERO
-   ========================================= */
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.button {
-  min-width: 74px;
-  min-height: 40px;
-  padding: 10px 16px;
-  border: 1.5px solid #111;
-  border-radius: 22px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.btns a {
+  display: inline-block;
+  margin-right: 8px;
+  margin-bottom: 6px;
+  padding: 8px 16px;
+  border-radius: 20px;
   font-size: 12px;
-  font-weight: bold;
   text-decoration: none;
 }
 
-.button-primary {
-  background: #111;
+.btn-fill {
+  background: #000;
   color: #fff;
 }
 
-.button-outline {
-  background: transparent;
-  color: #111;
+.btn-line {
+  border: 1.5px solid #000;
+  color: #000;
 }
 
-
-/* =========================================
-   5. FOTO PROFIL
-   ========================================= */
-
-.hero-photo {
+.photo {
   width: 320px;
   height: 420px;
   flex-shrink: 0;
   overflow: hidden;
-  border: 4px solid #111;
-  border-radius: 20px;
   background: #fff;
+  border: 4px solid #000;
+  border-radius: 20px;
   box-shadow:
-    12px 12px 0 #111,
+    12px 12px 0 #000,
     0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
-.hero-photo img {
+.photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-
-/* =========================================
-   6. BAGIAN ABOUT
-   ========================================= */
-
+/* About Biru */
 .about {
-  padding: 50px 6% 60px;
-  background: #2d5bff;
+  background: #2D5BFF;
   color: #fff;
+  padding: 50px 6% 60px;
   text-align: center;
 }
 
-.section-heading {
-  max-width: 520px;
-  margin: 0 auto;
+.about h2 {
+  margin-bottom: 10px;
 }
 
-.section-heading h2 {
-  margin: 0 0 10px;
-  font-size: 32px;
-}
-
-.section-heading p:last-child {
+.about p {
   max-width: 450px;
   margin: 0 auto 24px;
+  opacity: 0.9;
   font-size: 12px;
   line-height: 1.5;
-  opacity: 0.9;
 }
 
-
-/* =========================================
-   7. KARTU STATISTIK
-   ========================================= */
-
-.stats {
+.box-wrap {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-.stat-card {
-  min-width: 165px;
+.box {
   padding: 16px 24px;
-  border: 2px solid #111;
-  border-radius: 14px;
   background: #fff;
-  color: #111;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 14px;
   font-size: 12px;
   box-shadow:
-    6px 6px 0 #111,
+    6px 6px 0 #000,
     0 10px 20px rgba(0, 0, 0, 0.25);
 }
 
-.stat-card strong,
-.stat-card span {
+.box b {
   display: block;
-}
-
-.stat-card strong {
-  margin-bottom: 4px;
+  margin-bottom: 2px;
   font-size: 14px;
 }
 
-
-/* =========================================
-   8. LOGO BRAND
-   Semua logo memiliki area visual seragam.
-   ========================================= */
-
+/* Logo Brand Pengalaman */
 .brands {
   margin-top: 45px;
   text-align: center;
 }
 
-.brands h3 {
-  margin: 0 0 24px;
-  font-size: 12px;
+.brands span {
+  display: block;
+  margin-bottom: 24px;
   opacity: 0.75;
-  text-transform: uppercase;
+  font-size: 12px;
 }
 
 .brand-logos {
-  max-width: 900px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(5, 130px);
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 24px;
 }
 
 .brand {
-  width: 130px;
-  height: 72px;
-  padding: 8px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .brand img {
-  width: 100%;
-  height: 100%;
-  max-width: 114px;
-  max-height: 56px;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   border-radius: 8px;
 }
 
+/* Ukuran Khusus Tiap Brand */
+.brand-astro img {
+  width: 95px;
+}
 
-/* =========================================
-   9. FOOTER
-   ========================================= */
+.brand-shirato img {
+  width: 150px;
+}
 
-.site-footer {
+.brand-dailyco img {
+  width: 100px;
+}
+
+.brand-timezone img {
+  width: 115px;
+}
+
+.brand-gojek img {
+  width: 100px;
+}
+
+.brand-iss img {
+  width: 115px;
+}
+
+.brand-aos img {
+  width: 100px;
+}
+
+/* Footer Hitam */
+footer {
+  width: 100%;
   height: 35px;
-  display: grid;
-  place-items: center;
   background: #111;
-  color: #fff;
-  text-align: center;
 }
 
-.site-footer p {
-  font-size: 11px;
-  opacity: 0.7;
-}
-
-
-/* =========================================
-   10. MOBILE
-   ========================================= */
-
+/* Tampilan HP / Mobile */
 @media (max-width: 768px) {
-  .site-header {
+  header {
     gap: 12px;
-  }
-
-  .site-nav {
-    gap: 12px;
-  }
-
-  .site-nav a {
-    font-size: 13px;
   }
 
   .hero {
-    min-height: auto;
-    padding: 30px 6% 45px;
     flex-direction: column;
+    padding: 30px 6% 45px;
     text-align: center;
   }
 
-  .hero-copy {
-    width: 100%;
+  .text h1 {
+    font-size: 38px;
   }
 
-  .hero-description {
-    margin-right: auto;
-    margin-left: auto;
+  .btns a {
+    margin: 4px;
   }
 
-  .hero-actions {
-    justify-content: center;
-  }
-
-  .hero-photo {
+  .photo {
     width: min(260px, 80vw);
     height: auto;
     aspect-ratio: 260 / 340;
     margin-top: 10px;
   }
 
-  .stats {
-    gap: 12px;
-  }
-
-  .stat-card {
-    min-width: 145px;
-  }
-
   .brand-logos {
-    grid-template-columns: repeat(2, 120px);
-    gap: 14px 18px;
+    gap: 18px;
   }
 
   .brand {
-    width: 120px;
-    height: 64px;
+    height: 45px;
   }
 
-  .brand img {
-    max-width: 104px;
-    max-height: 48px;
+  .brand-astro img {
+    width: 75px;
+  }
+
+  .brand-shirato img {
+    width: 85px;
+  }
+
+  .brand-dailyco img {
+    width: 78px;
+  }
+
+  .brand-timezone img {
+    width: 90px;
+  }
+
+  .brand-gojek img {
+    width: 65px;
+  }
+
+  .brand-iss img {
+    width: 100px;
+  }
+
+  .brand-aos img {
+    width: 100px;
   }
 }
-
-
-/* =========================================
-   11. PONSEL KECIL
-   ========================================= */
-
-@media (max-width: 420px) {
-  .site-header {
-    min-height: 58px;
-  }
-
-  .site-nav {
-    gap: 8px;
-  }
-
-  .site-nav a {
-    font-size: 12px;
-  }
-
-  .hero {
-    padding-right: 5%;
-    padding-left: 5%;
-  }
-
-  .hero h1 {
-    font-size: 36px;
-  }
-
-  .stats {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .stat-card {
-    width: 170px;
-  }
-
-  .brand-logos {
-    grid-template-columns: repeat(2, 110px);
-    gap: 12px 10px;
-  }
-
-  .brand {
-    width: 110px;
-    height: 60px;
-  }
-
-  .brand img {
-    max-width: 94px;
-    max-height: 44px;
-  }
-   }
