@@ -17,6 +17,9 @@ body {
 
 /* Header dan logo */
 header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   background: #FFCC00;
   display: flex;
   justify-content: space-between;
